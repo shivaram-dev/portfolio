@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-3xs: 22.5rem;
+  --breakpoint-2xs: 25rem;
+  --breakpoint-xs: 30rem;
+  --breakpoint-2md: 56rem;
+  --breakpoint-2lg: 72rem;
+  --font-family-primary: "Outfit", sans-serif;
+  --color-primary: #000235;
+  --color-secondary: #aad9d9;
+  --color-effect1: #8080d7;
+  --color-effect2: #aad9d9;
+  --color-nav: #635880;
+  --color-button: #8c8cda;
+}
+
+@utility webkit-blur {
+  -webkit-backdrop-filter: blur(30);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-primary);
+  overflow-x: hidden;
+}
